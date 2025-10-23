@@ -1,0 +1,45 @@
+name: mp3_player
+description: A simple local MP3 player app built with Flutter.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Audio playback
+  just_audio: ^0.10.5
+
+  # Image picker (compatible with Flutter 3.35.6)
+  image_picker: ^1.2.0
+
+  # Color picker
+  flutter_colorpicker: ^1.1.0
+
+  # Permissions
+  permission_handler: ^12.0.1
+
+  # Local storage
+  shared_preferences: ^2.1.1
+
+  on_audio_query: ^2.9.0
+
+  google_fonts: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Only include assets if you actually have files
+  # If you don't have assets, comment out or remove this section
+  # assets:
+  #   - assets/
